@@ -1,25 +1,22 @@
+@import "@fontsource/audiowide";
+@import "@fontsource-variable/oxanium";
 @import "tailwindcss";
 
-@theme {
-	--color-kh-snow: #f5f8fc;
-	--color-kh-silver: #dce5f2;
-	--color-kh-sky: #9bbce9;
-	--color-kh-royal: #4169ae;
-	--color-kh-midnight: #182b4a;
-}
-
 :root {
-	font-family: "Segoe UI", Arial, sans-serif;
-	color: #182b4a;
-	background-color: #f5f8fc;
+	font-family: "Oxanium Variable", sans-serif;
+	color: #e9edff;
+	background: #070b32;
 }
 
 body {
 	margin: 0;
 	min-width: 320px;
-	min-height: 100vh;
 }
 
 #root {
 	min-height: 100vh;
+}
+
+.kh-font {
+	font-family: "Audiowide", sans-serif;
 }

@@ -22,13 +22,16 @@ export function WorldCard({ world }: Props) {
 				/>
 			</div>
 
-			<div className="mt-4 h-9 overflow-hidden">
+			<div className="mt-4 flex min-h-16 w-full items-start justify-center px-2">
 				<h2
-					className="translate-y-3 text-xl font-semibold text-[#183a70]
-                     opacity-0 transition-all duration-300
-                     group-hover:translate-y-0 group-hover:opacity-100
-                     group-focus-visible:translate-y-0
-                     group-focus-visible:opacity-100"
+					className="max-w-full text-center text-lg leading-snug
+               font-semibold text-[#F5A34C]
+               opacity-0 translate-y-2
+               transition-all duration-200
+               group-hover:opacity-100
+               group-hover:translate-y-0
+               group-focus-visible:opacity-100
+               group-focus-visible:translate-y-0"
 				>
 					{world.name}
 				</h2>
