@@ -6,7 +6,7 @@ export default defineConfig({
 	plugins: [react(), tailwindcss()],
 	server: {
 		proxy: {
-			"/api": {
+			"/kh-api": {
 				target: "http://localhost:8080",
 				changeOrigin: true,
 			},
