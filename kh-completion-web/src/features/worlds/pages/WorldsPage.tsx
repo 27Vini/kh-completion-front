@@ -16,7 +16,7 @@ export function WorldsPage() {
 	if (isError) return <p>Could not load worlds.</p>;
 
 	return (
-		<main className="min-h-screen bg-[#EAF4FF] px-6 py-12">
+		<main className="px-6 py-12">
 			<div className="mx-auto max-w-7xl">
 				<header className="mb-14 text-center">
 					<p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-[#4169ae]">
