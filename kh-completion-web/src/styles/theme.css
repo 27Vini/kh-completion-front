@@ -1,0 +1,15 @@
+@theme {
+	--color-kh-snow: #f5f8fc;
+	--color-kh-silver: #dce5f2;
+	--color-kh-sky: #9bbce9;
+	--color-kh-royal: #4169ae;
+	--color-kh-midnight: #182b4a;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	background: var(--color-kh-snow);
+	color: var(--color-kh-midnight);
+	font-family: "Segoe UI", Arial, sans-serif;
+}
