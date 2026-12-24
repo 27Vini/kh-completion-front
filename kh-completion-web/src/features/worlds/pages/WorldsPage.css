@@ -1,0 +1,103 @@
+.worlds-page {
+	min-height: 100vh;
+	background: #f3f0ea;
+	color: #202b3c;
+	padding: 72px 32px;
+}
+
+.worlds-container {
+	max-width: 1000px;
+	margin: 0 auto;
+}
+
+.worlds-header {
+	margin-bottom: 48px;
+}
+
+.worlds-edition {
+	font-size: 12px;
+	letter-spacing: 0.22em;
+	color: #637b99;
+}
+
+.worlds-header h1 {
+	font-family: Georgia, serif;
+	font-size: clamp(40px, 6vw, 68px);
+	font-weight: 400;
+	margin: 12px 0;
+}
+
+.worlds-header p {
+	color: #667185;
+	font-size: 15px;
+}
+
+.worlds-list {
+	border-top: 1px solid #b8c4d2;
+}
+
+.world-entry {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	gap: 28px;
+	padding: 24px 18px;
+	border: 0;
+	border-bottom: 1px solid #c9cdd2;
+	border-left: 3px solid transparent;
+	background: transparent;
+	color: inherit;
+	text-align: left;
+	cursor: pointer;
+	transition:
+		background 0.2s,
+		border-color 0.2s;
+}
+
+.world-entry:hover,
+.world-entry:focus-visible {
+	background: #dfe7ef;
+	border-left-color: #637b99;
+	outline: none;
+}
+
+.world-number {
+	font-size: 12px;
+	color: #8793a2;
+	font-variant-numeric: tabular-nums;
+}
+
+.world-name {
+	flex: 1;
+	font-size: 20px;
+	font-weight: 500;
+}
+
+.world-arrow {
+	font-size: 28px;
+	color: #637b99;
+}
+
+.worlds-footer {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 32px;
+	color: #667185;
+	font-size: 11px;
+	letter-spacing: 0.15em;
+}
+
+@media (max-width: 600px) {
+	.worlds-page {
+		padding: 40px 20px;
+	}
+
+	.world-entry {
+		gap: 16px;
+		padding: 20px 12px;
+	}
+
+	.world-name {
+		font-size: 16px;
+	}
+}

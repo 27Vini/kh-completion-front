@@ -1,0 +1,22 @@
+@import "@fontsource/audiowide";
+@import "@fontsource-variable/oxanium";
+@import "tailwindcss";
+
+:root {
+	font-family: "Oxanium Variable", sans-serif;
+	color: #e9edff;
+	background: #070b32;
+}
+
+body {
+	margin: 0;
+	min-width: 320px;
+}
+
+#root {
+	min-height: 100vh;
+}
+
+.kh-font {
+	font-family: "Audiowide", sans-serif;
+}
